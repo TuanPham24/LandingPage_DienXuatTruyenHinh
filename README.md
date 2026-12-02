@@ -11,24 +11,11 @@ thực hành lấy từ profile "SL2-PROFILE DIỄN XUẤT TRUYỀN HÌNH.pdf"; 
 
 Xem trang đang chạy: <https://dien-xuat-truyen-hinh-xi.vercel.app>
 
-### Máy tính
-
-![Phần đầu trang trên máy tính](<img width="3790" height="2060" alt="image" src="https://github.com/user-attachments/assets/f8a3c838-1baa-405d-be49-01d6585981a8" />
-)
-
-### Điện thoại
-
-<img width="1100" height="1927" alt="image" src="https://github.com/user-attachments/assets/8fc28456-c0cf-48d3-b83f-580c1b7cf16e" />
-
 
 ### Toàn trang
 
-<details>
-<summary>Bấm để xem toàn bộ trang</summary>
+<img width="1440" height="9854" alt="image" src="https://github.com/user-attachments/assets/2e5282ac-b4d4-4fe3-a08a-0fac7fd1aa51" />
 
-<img src="docs/screenshots/toan-trang.jpg" alt="Toàn bộ landing page" width="720">
-
-</details>
 
 ## Chạy thử
 
