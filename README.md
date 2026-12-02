@@ -13,11 +13,13 @@ Xem trang đang chạy: <https://dien-xuat-truyen-hinh-xi.vercel.app>
 
 ### Máy tính
 
-![Phần đầu trang trên máy tính](docs/screenshots/hero.jpg)
+![Phần đầu trang trên máy tính](<img width="3790" height="2060" alt="image" src="https://github.com/user-attachments/assets/f8a3c838-1baa-405d-be49-01d6585981a8" />
+)
 
 ### Điện thoại
 
-<img src="docs/screenshots/mobile.jpg" alt="Phần đầu trang trên điện thoại" width="320">
+<img width="1100" height="1927" alt="image" src="https://github.com/user-attachments/assets/8fc28456-c0cf-48d3-b83f-580c1b7cf16e" />
+
 
 ### Toàn trang
 
