@@ -19,9 +19,10 @@ export function Hero() {
             <Eyebrow tone="dark">{hero.eyebrow}</Eyebrow>
             <h1
               id="hero-title"
-              className="mt-5 font-display text-[clamp(2.5rem,1.6rem+4.2vw,4.75rem)] font-bold uppercase leading-[1.02] tracking-[-0.01em]"
+              className="mt-5 font-display text-[clamp(2.5rem,1.6rem+4.2vw,4.75rem)] font-bold uppercase leading-[1.4] tracking-[-0.01em]"
             >
-              <span className="block text-[0.42em] font-semibold tracking-[0.04em] text-accent-gold">Khóa đào tạo</span>
+              {/* Extra line height + gap: stacked Vietnamese diacritics (Ễ, Ấ, Ề) need room above each line. */}
+              <span className="mb-[0.6em] block text-[0.42em] font-semibold leading-tight tracking-[0.04em] text-accent-gold">Khóa đào tạo</span>
               <span className="block">Diễn xuất</span>
               <span className="block text-primary">Truyền hình</span>
             </h1>

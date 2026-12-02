@@ -40,7 +40,7 @@ export const contact = {
  * Paste only the long ID from ".../forms/d/e/<ID>/viewform". While it is empty,
  * the registration card asks visitors to call the hotline instead.
  */
-const FORM_ID = ""; // ⚑
+const FORM_ID = "1FAIpQLSdJOEIiOj3ljUy6X4-KuM-7tPFNJLNWjUGQdcpL9nmBmCOrRg"; // supplied by client 2026-12-02
 export const REGISTRATION_FORM_URL = FORM_ID ? `https://docs.google.com/forms/d/e/${FORM_ID}/viewform` : "";
 export const REGISTER_ANCHOR = "#dang-ky";
 export const CTA_LABEL = "Đăng ký tư vấn";
