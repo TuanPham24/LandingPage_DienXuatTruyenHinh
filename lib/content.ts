@@ -21,7 +21,7 @@ export const organizer = {
   logos: [
     { name: "VTV Nam Bộ", logo: "/images/brand/vtvnambo-logo.png", width: 397, height: 98, h: "h-6 sm:h-7" },
     { name: "VTV College — Trường Cao đẳng Truyền hình", logo: "/images/brand/vtvcollege-logo.png", width: 219, height: 156, h: "h-8 sm:h-9" },
-    { name: "VSCN — VTV South Creators Network", logo: "/images/brand/vscn-logo.png", width: 600, height: 374, h: "h-8 sm:h-9" },
+    { name: "VSCN — VTV South Creators Network", logo: "/images/brand/vscn-logo-transparent.png", width: 600, height: 374, h: "h-8 sm:h-9" },
     { name: "V-HUB", logo: "/images/brand/vhub-logo.png", width: 596, height: 220, h: "h-6 sm:h-7" },
   ],
 } as const;
