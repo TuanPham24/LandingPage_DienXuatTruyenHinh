@@ -14,7 +14,7 @@ Xem trang đang chạy: <https://dien-xuat-truyen-hinh-xi.vercel.app>
 
 ### Toàn trang
 
-<img width="1440" height="9854" alt="image" src="https://github.com/user-attachments/assets/2e5282ac-b4d4-4fe3-a08a-0fac7fd1aa51" />
+![Toàn bộ landing page trên máy tính (1440px)](docs/screenshots/toan-trang.jpg)
 
 
 ## Chạy thử
