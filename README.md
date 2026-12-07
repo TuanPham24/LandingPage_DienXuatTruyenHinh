@@ -7,14 +7,13 @@ Nội dung theo script "LandingPage_02_DienXuatTruyenHinh.docx" (S01–S13). Ả
 thực hành lấy từ profile "SL2-PROFILE DIỄN XUẤT TRUYỀN HÌNH.pdf"; ảnh hero là poster của khóa. Các mục đánh dấu
 `// ⚑` trong `lib/content.ts` đang chờ khách hàng cung cấp.
 
-## Giao diện
+## Giao diện toàn trang
 
-Xem trang đang chạy: <https://dien-xuat-truyen-hinh-xi.vercel.app>
+Chụp từ bản đang chạy trên Vercel (ngày 07/12/2026): <https://dien-xuat-truyen-hinh-xi.vercel.app>
 
-
-### Toàn trang
-
-![Toàn bộ landing page trên máy tính (1440px)](docs/screenshots/toan-trang.jpg)
+| Máy tính (1440px) | Điện thoại (390px) |
+| --- | --- |
+| <img src="docs/screenshots/toan-trang.jpg" alt="Giao diện toàn trang trên máy tính" width="480"> | <img src="docs/screenshots/toan-trang-mobile.jpg" alt="Giao diện toàn trang trên điện thoại" width="200"> |
 
 
 ## Chạy thử
